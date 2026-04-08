@@ -1,0 +1,8 @@
+[Unit]
+Description=Twitter material monitor
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/twitter-monitor
+EnvironmentFile=/opt/twitter-monitor/.env
+ExecStart=/opt/twitter-monitor/run_twitter_push.sh

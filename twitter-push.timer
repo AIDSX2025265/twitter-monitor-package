@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Twitter material monitor every 30 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30min
+Unit=twitter-push.service
+
+[Install]
+WantedBy=timers.target

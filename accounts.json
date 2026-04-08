@@ -1,0 +1,34 @@
+{
+  "accounts": [
+    {
+      "username": "theapplehub",
+      "enabled": true,
+      "label": "Apple Hub"
+    },
+    {
+      "username": "markgurman",
+      "enabled": true,
+      "label": "Mark Gurman"
+    },
+    {
+      "username": "appltrack",
+      "enabled": true,
+      "label": "ApplTrack"
+    },
+    {
+      "username": "MacRumors",
+      "enabled": true,
+      "label": "MacRumors"
+    },
+    {
+      "username": "evleaks",
+      "enabled": true,
+      "label": "evleaks"
+    },
+    {
+      "username": "OnLeaks",
+      "enabled": true,
+      "label": "OnLeaks"
+    }
+  ]
+}
